@@ -1,10 +1,5 @@
 ### Grow a Garden Wiki
 - [[Home]]
 - [[How to Play]]
-- [[Plants List]]
-- [[Tools & Upgrades]]
-- [[Currencies & Shop]]
-- [[Quests & Events]]
-- [[Gamepasses & Perks]]
-- [[FAQ]]
-- [[Changelog]]
+- [[quests]]
+- [[shops]]
