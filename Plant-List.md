@@ -1,7 +1,6 @@
 # Obtainable Plants 🌱
 
-These are plants players can collect normally in-game.  
-Click a plant name to see its page, or click rarity to see all plants in that rarity.
+These are plants players can obtain normally in-game.
 
 | Plant              | Rarity        |
 |--------------------|---------------|
@@ -60,7 +59,7 @@ Click a plant name to see its page, or click rarity to see all plants in that ra
 
 # Unobtainable Plants 🚫
 
-These plants exist in the game files but **cannot be obtained anymore ** without admin commands.  
+These plants exist but cannot be obtained anymore without admin commands.  
 
 | Plant | Rarity |
 |-------|--------|
