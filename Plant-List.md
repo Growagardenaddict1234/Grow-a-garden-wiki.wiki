@@ -99,4 +99,39 @@ These plants exist but cannot be obtained anymore without admin commands.
 | [Cranberry](Cranberry) | [Legendary](Legendary) |
 | [Cantaloupe](Cantaloupe) | [Legendary](Legendary) |
 | [Boneboo](Boneboo) | [Legendary](Legendary) |
+| [Aloe Vera](Aloe-Vera) | [Legendary](Legendary) |
+| [Suncoil](Suncoil) | [Mythical](Mythical) |
+| [Passionfruit](Passionfruit) | [Mythical](Mythical) |
+| [Parasol Flower](Parasol-Flower) | [Mythical](Mythical) |
+| [Nectarine](Nectarine) | [Mythical](Mythical) |
+| [Moonglow](Moonglow) | [Mythical](Mythical) |
+| [Moon Melon](Moon-Melon) | [Mythical](Mythical) |
+| [Moon Mango](Moon-Mango) | [Mythical](Mythical) |
+| [Lily Of The Valley](Lily-Of-The-Valley) | [Mythical](Mythical) |
+| [Honeysuckle](Honeysuckle) | [Mythical](Mythical) |
+| [Guanabana](Guanabana) | [Mythical](Mythical) |
+| [Firefly Fern](Firefly-Fern) | [Mythical](Mythical) |
+| [Eggplant](Eggplant) | [Mythical](Mythical) |
+| [Easter Egg](Easter-Egg) | [Mythical](Mythical) |
+| [Cocovine](Cocovine) | [Mythical](Mythical) |
+| [Celestiberry](Celestiberry) | [Mythical](Mythical) |
+| [Blood Banana](Blood-Banana) | [Mythical](Mythical) |
+| [Bendboo](Bendboo) | [Mythical](Mythical) |
+| [Venus Fly Trap](Venus-Fly-Trap) | [Divine](Divine) |
+| [Traveler's Fruit](Traveler's-Fruit) | [Divine](Divine) |
+| [Taco Fern](Taco-Fern) | [Divine](Divine) |
+| [Soul Fruit](Soul-Fruit) | [Divine](Divine) |
+| [Rosy Delight](Rosy-Delight) | [Divine](Divine) |
+| [Moon Blossom](Moon-Blossom) | [Divine](Divine) |
+| [Lotus](Lotus) | [Divine](Divine) |
+| [Hive Fruit](Hive-Fruit) | [Divine](Divine) |
+| [Grand Volcania](Grand-Volcania) | [Divine](Divine) |
+| [Grand Tomato](Grand-Tomato) | [Divine](Divine) |
+| [Fossilight](Fossilight) | [Divine](Divine) |
+| [Cursed Fruit](Cursed-Fruit) | [Divine](Divine) |
+| [Cherry Blossom](Cherry-Blossom) | [Divine](Divine) |
+| [Candy Blossom](Candy-Blossom) | [Divine](Divine) |
+| [Tranquil Bloom](Tranquil-Bloom) | [Prismatic](Prismatic) |
+| [Elephant Ears](Elephant-Ears) | [Prismatic](Prismatic) |
+| [Bone Blossom](Bone-Blossom) | [Transcendent](Transcendent) |
 
