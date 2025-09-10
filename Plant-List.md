@@ -58,4 +58,47 @@ Click a plant name to see its page, or click rarity to see all plants in that ra
 | [Elder Strawberry](Elder-Strawberry) | [Prismatic](Prismatic) |
 | [Romanesco](Romanesco) | [Prismatic](Prismatic) |
 
-**Tags:** #Plant #Obtainable
+# Unobtainable Plants 🚫
+
+These plants exist in the game files but **cannot be obtained anymore ** without admin commands.  
+
+| Plant | Rarity |
+|-------|--------|
+| [Wild Carrot](Wild-Carrot) | [Uncommon](Uncommon) |
+| [Stonebite](Stonebite) | [Uncommon](Uncommon) |
+| [Red Lollipop](Red-Lollipop) | [Uncommon](Uncommon) |
+| [Nightshade](Nightshade) | [Uncommon](Uncommon) |
+| [Manuka Flower](Manuka-Flower) | [Uncommon](Uncommon) |
+| [Lavender](Lavender) | [Uncommon](Uncommon) |
+| [Crocus](Crocus) | [Uncommon](Uncommon) |
+| [Succulent](Succulent) | [Rare](Rare) |
+| [Pear](Pear) | [Rare](Rare) |
+| [Paradise Petal](Paradise-Petal) | [Rare](Rare) |
+| [Nectarshade](Nectarshade) | [Rare](Rare) |
+| [Mint](Mint) | [Rare](Rare) |
+| [Liberty Lily](Liberty-Lily) | [Rare](Rare) |
+| [Glowshroom](Glowshroom) | [Rare](Rare) |
+| [Delphinium](Delphinium) | [Rare](Rare) |
+| [Dandelion](Dandelion) | [Rare](Rare) |
+| [Candy Sunflower](Candy-Sunflower) | [Rare](Rare) |
+| [Blue Lollipop](Blue-Lollipop) | [Rare](Rare) |
+| [Bee Balm](Bee-Balm) | [Rare](Rare) |
+| [White Mulberry](White-Mulberry) | [Legendary](Legendary) |
+| [Violet Corn](Violet-Corn) | [Legendary](Legendary) |
+| [Starfruit](Starfruit) | [Legendary](Legendary) |
+| [Sakura Bush](Sakura-Bush) | [Legendary](Legendary) |
+| [Papaya](Papaya) | [Legendary](Legendary) |
+| [Nectar Thorn](Nectar-Thorn) | [Legendary](Legendary) |
+| [Moonflower](Moonflower) | [Legendary](Legendary) |
+| [Lumira](Lumira) | [Legendary](Legendary) |
+| [Horned Dinoshroom](Horned-Dinoshroom) | [Legendary](Legendary) |
+| [Fruitball](Fruitball) | [Legendary](Legendary) |
+| [Firework Flower](Firework-Flower) | [Legendary](Legendary) |
+| [Enkaku](Enkaku) | [Legendary](Legendary) |
+| [Durian](Durian) | [Legendary](Legendary) |
+| [Dragon Sapling](Dragon-Sapling) | [Legendary](Legendary) |
+| [Cranberry](Cranberry) | [Legendary](Legendary) |
+| [Cantaloupe](Cantaloupe) | [Legendary](Legendary) |
+| [Boneboo](Boneboo) | [Legendary](Legendary) |
+| [A]()
+
