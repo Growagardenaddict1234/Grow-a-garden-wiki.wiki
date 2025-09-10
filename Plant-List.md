@@ -99,5 +99,4 @@ These plants exist but cannot be obtained anymore without admin commands.
 | [Cranberry](Cranberry) | [Legendary](Legendary) |
 | [Cantaloupe](Cantaloupe) | [Legendary](Legendary) |
 | [Boneboo](Boneboo) | [Legendary](Legendary) |
-| [A]()
 
